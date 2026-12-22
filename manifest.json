@@ -1,0 +1,23 @@
+{
+  "name": "النفیس اکیڈمی — کورنگ روڈ، بنی گالہ، اسلام آباد",
+  "short_name": "النفیس اکیڈمی",
+  "description": "تعلیمی، انتظامی اور مالیاتی نظام",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#065f46",
+  "dir": "rtl",
+  "lang": "ur",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
